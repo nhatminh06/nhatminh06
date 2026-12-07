@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal profile of Minh Pham, a systems software and distributed infrastructure student" width="100%" />
+  <img src="assets/terminal.svg" alt="Terminal profile of Minh Pham, focused on systems software, Linux, and distributed infrastructure" width="100%" />
 </div>
 
 <div align="center">
@@ -21,14 +21,14 @@ performance, and how systems behave under failure.
 
 ### `minh@github:~$ ls -lah ~/selected-projects`
 
-| Permissions | Repository | Engineering focus |
+| Track | Project | Engineering focus |
 | :--- | :--- | :--- |
-| `drwxr-xr-x` | **[WireStack](https://github.com/nhatminh06/wirestack)** | Userspace TCP/IP stack and networking. |
-| `drwxr-xr-x` | **[QuorumKV](https://github.com/nhatminh06/quorumkv)** | Distributed key-value storage and Raft consensus. |
-| `drwxr-xr-x` | **[Aegis](https://github.com/nhatminh06/aegis)** | Kubernetes GitOps infrastructure and security. |
-| `drwxr-xr-x` | **[Linux Virtual Accelerator](https://github.com/nhatminh06/linux-virtual-accelerator)** | Linux kernel driver and device interfaces. |
-| `drwxr-xr-x` | **[PageDB](https://github.com/nhatminh06/pagedb)** | Database and storage internals. |
-| `drwxr-xr-x` | **[ForgeCI](https://github.com/nhatminh06/forgeci)** | Distributed CI execution infrastructure. |
+| Linux & Systems | **[WireStack](https://github.com/nhatminh06/wirestack)** | Userspace TCP/IP, congestion control, and Linux interoperability. |
+| Linux & Systems | **[Linux Virtual Accelerator](https://github.com/nhatminh06/linux-virtual-accelerator)** | Linux driver, concurrency, and bounded asynchronous execution; software-only QEMU validation, KASAN/KCSAN/UBSAN/lockdep not enabled. |
+| DevOps & Distributed Infrastructure | **[Aegis](https://github.com/nhatminh06/aegis)** | Kubernetes GitOps, supply-chain security, policy, reconciliation, and recovery. |
+| DevOps & Distributed Infrastructure | **[CogniFlow](https://github.com/nhatminh06/personal-cognitive-load-monitor)** | Local pipeline qualification only; public app is a separate Worker/D1 MVP; synthetic data, GKE/GCS runtime not run. |
+| Software & Data Engineering | **[CommerceCore](https://github.com/nhatminh06/commercecore)** | Transactional correctness, concurrency, and event-driven services. |
+| Software & Data Engineering | **[Market Pulse](https://github.com/nhatminh06/market-pulse)** | Reproducible data pipelines, orchestration, Iceberg storage, and data-quality gates. |
 
 ### `minh@github:~$ cat /etc/tech-stack`
 
