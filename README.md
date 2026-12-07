@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal-themed profile of Minh Pham, systems and ML infrastructure engineer" width="100%" />
+  <img src="assets/terminal.svg" alt="Terminal profile of Minh Pham, a systems software and distributed infrastructure student" width="100%" />
 </div>
 
 <div align="center">
@@ -11,39 +11,40 @@
 ### `minh@github:~$ cat about.txt`
 
 ```text
-I build dependable systems close to the hardware and useful in production.
+Computer Science student at the University of Minnesota, Twin Cities,
+graduating May 2028. I build and study computing systems, focusing on
+Linux, systems programming, distributed systems, and reliable infrastructure.
 
-Currently exploring the intersection of distributed systems, Linux,
-computer architecture, GPU performance, and machine learning systems.
+I'm especially interested in correctness, concurrency, reproducibility,
+performance, and how systems behave under failure.
 ```
 
-### `minh@github:~$ ls -lah ~/featured-projects`
+### `minh@github:~$ ls -lah ~/selected-projects`
 
-| Permissions | Repository | What I'm building |
+| Permissions | Repository | Engineering focus |
 | :--- | :--- | :--- |
-| `drwxr-xr-x` | **[TensorForge](https://github.com/nhatminh06/tensorforge)** | GPU roofline modeling, profiling, and performance analysis with PyTorch and CUDA. |
-| `drwxr-xr-x` | **[QuorumKV](https://github.com/nhatminh06/quorumkv)** | A distributed key-value store built around Raft consensus and fault tolerance. |
-| `drwxr-xr-x` | **[WireStack](https://github.com/nhatminh06/wirestack)** | A TCP/IP stack built from scratch to understand how packets move through a network. |
-| `drwxr-xr-x` | **[Aegis](https://github.com/nhatminh06/aegis)** | Secure GitOps private-cloud platform with Kubernetes, FluxCD, Cilium, and Kyverno. |
-| `drwxr-xr-x` | **[CommerceCore](https://github.com/nhatminh06/commercecore)** | Event-driven commerce backend focused on transactional correctness and failure recovery. |
-| `drwxr-xr-x` | **[Linux Kernel Lab](https://github.com/nhatminh06/linux-kernel-lab)** | Linux kernel, QEMU, and device-driver experiments. |
+| `drwxr-xr-x` | **[WireStack](https://github.com/nhatminh06/wirestack)** | Userspace TCP/IP stack and networking. |
+| `drwxr-xr-x` | **[QuorumKV](https://github.com/nhatminh06/quorumkv)** | Distributed key-value storage and Raft consensus. |
+| `drwxr-xr-x` | **[Aegis](https://github.com/nhatminh06/aegis)** | Kubernetes GitOps infrastructure and security. |
+| `drwxr-xr-x` | **[Linux Virtual Accelerator](https://github.com/nhatminh06/linux-virtual-accelerator)** | Linux kernel driver and device interfaces. |
+| `drwxr-xr-x` | **[PageDB](https://github.com/nhatminh06/pagedb)** | Database and storage internals. |
+| `drwxr-xr-x` | **[ForgeCI](https://github.com/nhatminh06/forgeci)** | Distributed CI execution infrastructure. |
 
 ### `minh@github:~$ cat /etc/tech-stack`
 
 ```yaml
-languages: [C++, C, Go, Python, Java, TypeScript, SQL, Bash]
-systems: [Linux, Raft, TCP/IP, Operating Systems, Computer Architecture]
-infrastructure: [Docker, Kubernetes, FluxCD, Terraform, GitHub Actions]
+languages: [C, C++, Go, Python, Java, TypeScript, SQL, Bash]
+systems: [Linux, Operating Systems, TCP/IP, Distributed Systems, Raft]
+infrastructure: [Docker, Kubernetes, GitOps, Terraform, GitHub Actions]
 data: [PostgreSQL, Kafka, Redis]
-ml_systems: [PyTorch, CUDA, NVML, MLflow]
+supporting-interests: [Computer Architecture, GPU Computing, ML Systems]
 ```
 
 ### `minh@github:~$ ./what-im-working-on.sh`
 
-```diff
-+ Performance engineering for efficient AI on real hardware
-+ Distributed systems and systems software
-+ Building, measuring, breaking, and fixing production-like systems
+```text
+Exploring Linux, systems software, and distributed infrastructure.
+Seeking Summer 2027 engineering internships.
 ```
 
 ### `minh@github:~$ cat principles.ini`

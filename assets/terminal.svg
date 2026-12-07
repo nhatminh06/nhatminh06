@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580" role="img" aria-labelledby="title desc">
   <title id="title">Minh Pham — Terminal Profile</title>
-  <desc id="desc">An animated Linux terminal showing Minh Pham's identity, interests in systems and ML infrastructure, and selected GitHub projects.</desc>
+  <desc id="desc">An animated Linux terminal showing Minh Pham's systems software and distributed infrastructure focus.</desc>
   <defs>
     <linearGradient id="shell" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0b1420"/><stop offset="1" stop-color="#080f19"/></linearGradient>
     <linearGradient id="aside" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0f1b2c"/><stop offset="1" stop-color="#0a1422"/></linearGradient>
@@ -75,7 +75,7 @@
     <text x="47" y="409" class="mono" fill="#96aac0" font-size="14">$ systemctl status</text>
     <circle cx="52" cy="436" r="3" fill="#81e4a1"/><text x="65" y="440" class="mono" fill="#81e4a1" font-size="13">linux</text>
     <circle cx="52" cy="460" r="3" fill="#81e4a1"/><text x="65" y="464" class="mono" fill="#81e4a1" font-size="13">distributed-systems</text>
-    <circle cx="52" cy="484" r="3" fill="#81e4a1"/><text x="65" y="488" class="mono" fill="#81e4a1" font-size="13">ml-infrastructure</text>
+    <circle cx="52" cy="484" r="3" fill="#81e4a1"/><text x="65" y="488" class="mono" fill="#81e4a1" font-size="13">networking</text>
     <path d="M47 527H105" stroke="#63d2e5" stroke-width="4" stroke-linecap="round" class="meterA"/>
     <path d="M114 527H172" stroke="#95f0ab" stroke-width="4" stroke-linecap="round" class="meterB"/>
     <path d="M181 527H240" stroke="#b9a4f4" stroke-width="4" stroke-linecap="round" class="meterC"/>
@@ -94,27 +94,27 @@
     </g>
     <g class="appear4">
       <text x="348" y="271" class="mono white" font-size="27" font-weight="700">Minh Pham</text>
-      <text x="348" y="300" class="mono out">CS + Mathematics  <tspan fill="#6bd9e7">@ University of Minnesota</tspan></text>
+      <text x="348" y="300" class="mono out">CS student <tspan fill="#6bd9e7">@ UMN Twin Cities</tspan></text>
     </g>
     <g class="appear5">
       <text x="348" y="347" class="mono cmd cmdtype3">$ cat /etc/focus</text>
     </g>
     <g class="appear6">
-      <text x="348" y="382" class="mono out">distributed systems <tspan fill="#738da3">/</tspan> Linux <tspan fill="#738da3">/</tspan> networking</text>
-      <text x="348" y="407" class="mono out">ML systems <tspan fill="#738da3">/</tspan> GPU performance <tspan fill="#738da3">/</tspan> cloud infra</text>
+      <text x="348" y="382" class="mono out">Linux <tspan fill="#738da3">/</tspan> systems software <tspan fill="#738da3">/</tspan> networking</text>
+      <text x="348" y="407" class="mono out">distributed systems <tspan fill="#738da3">/</tspan> reliable infrastructure</text>
     </g>
     <g class="appear7">
       <text x="348" y="453" class="mono cmd cmdtype4">$ ls ~/projects | head -n 6</text>
     </g>
     <g class="appear8">
-      <text x="348" y="488" class="mono cyan" font-size="17">quorumkv/</text>
-      <text x="510" y="488" class="mono purple" font-size="17">tensorforge/</text>
-      <text x="695" y="488" class="mono cyan" font-size="17">wirestack/</text>
+      <text x="348" y="488" class="mono cyan" font-size="17">wirestack/</text>
+      <text x="510" y="488" class="mono cyan" font-size="17">quorumkv/</text>
+      <text x="695" y="488" class="mono cyan" font-size="17">aegis/</text>
     </g>
     <g class="appear9">
-      <text x="348" y="514" class="mono cyan" font-size="17">aegis/</text>
-      <text x="510" y="514" class="mono purple" font-size="17">commercecore/</text>
-      <text x="713" y="514" class="mono cyan" font-size="17">linux-kernel-lab/</text>
+      <text x="348" y="514" class="mono cyan" font-size="17">pagedb/</text>
+      <text x="510" y="514" class="mono cyan" font-size="17">forgeci/</text>
+      <text x="713" y="514" class="mono muted" font-size="17">Summer 2027 internship</text>
     </g>
     <g class="appear10">
       <text x="348" y="546" class="mono" fill="#9af7af" font-size="17">minh@github:~$</text>
